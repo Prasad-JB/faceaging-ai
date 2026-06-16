@@ -1,136 +1,196 @@
-
 # FaceAging AI — Realistic Face Aging and De-Aging with AI
 
-**FaceAging AI** is an advanced AI-powered web application that transforms face images to appear older or younger with realistic results. It leverages deep learning models for face detection and age transformation, offering an intuitive interface for users to upload images and see instant aged or de-aged outputs.
+**FaceAging AI** is an AI-powered web application that transforms face images to appear older or younger with realistic results. It leverages deep learning models for face detection and age transformation, providing an intuitive interface for users to upload images and instantly generate aged or de-aged versions.
 
 ---
+
 ## 🔗 Demo
 
-[![Click here to view the demo](https://img.shields.io/badge/%20HuggingFace-FaceAging--AI-blue?logo=huggingface)](https://huggingface.co/spaces/Prasad JB/FaceAging-AI)
+> Add your Hugging Face Space URL here once deployed.
 
-## Features
-
-* **Face Aging & De-Aging**: Convert young faces to old and vice versa with high visual fidelity.
-* **Automatic Face Detection**: Detects faces in uploaded images using OpenCV to process only valid faces.
-* **Base64 Image Encoding**: Returns transformed images efficiently encoded for seamless frontend display.
-* **FastAPI Backend**: Robust and scalable backend API handling image processing and AI inference.
-* **Simple, Responsive UI**: User-friendly frontend using HTML, CSS, JavaScript, and Jinja2 templates.
-* **CORS Enabled**: Allows cross-origin requests for flexible frontend-backend integration.
-
----
-
-## Tech Stack
-
-* **Backend**: FastAPI (Python)
-* **Frontend**: HTML, CSS, JavaScript, Jinja2 Templates
-* **AI & Image Processing**: OpenCV, Pillow, NumPy, Custom Face Aging Models
-* **Deployment**: Cloud-ready (Render, Heroku, or any ASGI-compatible platform)
-
----
-
-## Project Structure
-
+```text
+https://huggingface.co/spaces/your-space-name
 ```
+
+---
+
+## ✨ Features
+
+* **Face Aging & De-Aging** — Convert young faces to old and vice versa with realistic visual transformations.
+* **Automatic Face Detection** — Detects and processes valid faces using OpenCV.
+* **Efficient Image Handling** — Returns transformed images as Base64-encoded data for seamless frontend rendering.
+* **FastAPI Backend** — Lightweight and scalable API architecture.
+* **Responsive UI** — Clean interface built using HTML, CSS, JavaScript, and Jinja2 templates.
+* **CORS Support** — Enables frontend-backend communication across domains.
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+
+* FastAPI
+* Python
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+* Jinja2 Templates
+
+### AI & Image Processing
+
+* OpenCV
+* Pillow
+* NumPy
+* Custom Face Aging Models
+
+### Deployment
+
+* Render
+* Heroku
+* Any ASGI-Compatible Platform
+
+---
+
+## 📂 Project Structure
+
+```text
 faceaging-ai/
-├── main.py                     # FastAPI app entry point with endpoints
-├── helper.py                   # AI face aging helper functions & models
-├── static/                     # Static files (CSS, JS, images)
-├── templates/                  # HTML templates (Jinja2)
-├── requirements.txt            # Python dependencies
-├── README.md                   # Project documentation (this file)
-└── Procfile                    # For deployment (if using Heroku/Render)
+├── main.py
+├── helper.py
+├── static/
+├── templates/
+├── requirements.txt
+├── README.md
+└── Procfile
 ```
 
 ---
 
-## Setup and Installation
+## 🚀 Setup and Installation
 
 ### Prerequisites
 
 * Python 3.8+
-* Virtual environment tool (venv or conda)
-* FastAPI, Uvicorn, OpenCV, Pillow, NumPy (see requirements.txt)
+* Virtual Environment (venv)
+* FastAPI
+* Uvicorn
+* OpenCV
+* Pillow
+* NumPy
 
-### Steps
+### Installation
 
-1. **Clone the repository**
+#### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Prasad JB2/faceaging-ai.git
+git clone https://github.com/pxxad/faceaging-ai.git
 cd faceaging-ai
 ```
 
-2. **Create and activate a virtual environment**
+#### 2. Create a Virtual Environment
 
 ```bash
 python -m venv venv
-source venv/bin/activate      # Windows: venv\Scripts\activate
 ```
 
-3. **Install dependencies**
+Activate it:
+
+**Linux / macOS**
+
+```bash
+source venv/bin/activate
+```
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+#### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. **Run the FastAPI development server**
+#### 4. Start the Application
 
 ```bash
 uvicorn main:app --reload
 ```
 
-5. **Access the app**
+#### 5. Open in Browser
 
-Open your browser and navigate to:
-
-```
+```text
 http://127.0.0.1:8000
 ```
 
-Upload a face image, select the conversion type (Young to Old or Old to Young), and click Generate to see the transformed image.
+Upload an image, choose the transformation mode, and generate the result instantly.
 
 ---
 
-## API Endpoints
+## 📡 API Endpoints
 
-* `GET /` — Serves the main web interface.
-* `POST /convert/` — Accepts an image file and conversion type, returns the aged or de-aged image as a base64 string.
+### GET /
 
----
+Serves the main web interface.
 
-## Deployment
+### POST /convert/
 
-You can deploy this FastAPI app on any ASGI-compatible platform:
+Accepts:
 
-* **Render:** Easy cloud deployment with automatic Dockerfile or Python environment detection.
-* **Heroku:** Use the provided `Procfile` and `requirements.txt`.
-* **Other platforms:** Ensure support for Python 3.8+, ASGI, and WebSocket if needed.
+* Image file
+* Conversion type
 
----
+Returns:
 
-## Contribution
-
-Contributions are welcome! Please open issues or submit pull requests for:
-
-* Improving model accuracy
-* Enhancing UI/UX
-* Adding new features or endpoints
-* Optimizing performance
+* Base64-encoded transformed image
 
 ---
 
-## License
+## 🌍 Deployment
 
-MIT License — free to use, modify, and distribute.
+You can deploy this project on:
+
+* Render
+* Heroku
+* Railway
+* VPS Servers
+* Any ASGI-Compatible Cloud Platform
+
+Make sure Python 3.8+ and the required dependencies are installed.
 
 ---
 
-## Contact
+## 🤝 Contributing
 
-**Prasad JB**
-Master’s in Artificial Intelligence & Machine Learning, IIIT Lucknow
-[GitHub](https://github.com/Prasad JB2) | [LinkedIn](https://linkedin.com/in/Prasad JB) | [Instagram](https://instagram.com/Prasad JB_)
+Contributions are welcome.
+
+Possible improvements:
+
+* Improve aging model accuracy
+* Enhance UI/UX
+* Add batch image processing
+* Optimize inference performance
+* Support multiple face transformations
 
 ---
 
+## 📜 License
 
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Prasad J B**
+GitHub: https://github.com/pxxad
+LinkedIn: https://www.linkedin.com/in/prasad-jb-a67416339
+
+---
+
+⭐ If you found this project useful, consider giving it a star.
